@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "logistics", "sample": true, "image": "case-1",
+    "industry": "Logistics", "service": "Business Technology Solution",
+    "title": "Purchase approvals in 1 day, down from 5",
+    "summary": "Requests moved from chat messages into one tracked workflow.",
+    "size": "20 to 50 staff", "apps": "Zoho Creator, Zoho Analytics", "timeline": "6 weeks",
+    "challenge": "Purchase requests were sent in chat messages and often got lost.",
+    "noticed": "One manager was the only person who knew the status of each request.",
+    "steps": ["Mapped the approval route", "Demonstrated the workflow", "Built and trained the team"],
+    "results": [["1 day", "average approval time"], ["1 place", "for every request"], ["100%", "of requests tracked"]],
+    "quote": "We can now see who needs to act on every request.",
+    "person": "Sample name, Operations Manager"
+  },
+  {
+    "slug": "retail", "sample": true, "image": "case-2",
+    "industry": "Retail", "service": "Web and App Development",
+    "title": "Every sales lead followed up",
+    "summary": "A shared pipeline replaced notebooks and memory.",
+    "size": "10 to 20 staff", "apps": "Zoho CRM, Zoho Forms", "timeline": "4 weeks",
+    "challenge": "Enquiries arrived through many channels and some were never answered.",
+    "noticed": "Each salesperson kept a separate list.",
+    "steps": ["Listed every enquiry channel", "Agreed one sales process", "Launched the shared pipeline"],
+    "results": [["1 list", "for all leads"], ["Same day", "first response"], ["0", "leads in notebooks"]],
+    "quote": "Nothing slips through now.",
+    "person": "Sample name, Store Manager"
+  },
+  {
+    "slug": "education", "sample": true, "image": "case-3",
+    "industry": "Education", "service": "Business Technology Solution",
+    "title": "Enrolment records in one place",
+    "summary": "Forms, payments and follow-up connected for the admin team.",
+    "size": "30 to 60 staff", "apps": "Zoho Creator, Zoho Forms", "timeline": "8 weeks",
+    "challenge": "Enrolment details were spread across paper forms and spreadsheets.",
+    "noticed": "Staff typed the same details several times.",
+    "steps": ["Traced the enrolment journey", "Designed one record per student", "Moved the team to the new system"],
+    "results": [["1 record", "per student"], ["1 entry", "for each detail"], ["Live", "enrolment dashboard"]],
+    "quote": "Our staff were using it confidently after training.",
+    "person": "Sample name, Admin Lead"
+  }
+]
