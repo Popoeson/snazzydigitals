@@ -17,3 +17,7 @@ document.addEventListener('keydown', (event) => {
   nav?.classList.remove('is-open');
   menuButton?.setAttribute('aria-expanded', 'false');
 });
+
+document.querySelectorAll('.main-nav a').forEach((link) => {
+  if (link.pathname === location.pathname) link.setAttribute('aria-current', 'page');
+});
