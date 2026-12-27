@@ -1,0 +1,30 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 20px;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  font: 600 1rem Inter, system-ui, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 150ms, filter 150ms;
+}
+.btn:hover { transform: translateY(-2px); filter: brightness(0.95); }
+.btn--cta { background: var(--cta-bg); color: var(--cta-text); }
+.btn--outline { background: transparent; color: var(--primary); border-color: var(--primary); }
+
+.card {
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+.section--alt .card { background: var(--bg); }
+
+.grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+}
