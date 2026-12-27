@@ -120,3 +120,9 @@
 }
 
 .partner-badge { height: auto; padding: 8px 12px; background: #fff; border-radius: 8px; }
+
+.hp { position: absolute; left: -9999px; }
+.field-error { color: #c62828; font-weight: 400; }
+:root[data-theme="dark"] .field-error { color: #ff7b7b; }
+.consult-form [aria-invalid="true"] { border-color: #c62828; }
+.consult-form button:disabled { opacity: 0.5; cursor: not-allowed; }
