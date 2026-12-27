@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {{> head}}
+  <title>Web and App Development | Snazzy Digital Techspace</title>
+  <meta name="description" content="Websites and apps designed around what your customers and staff need to do.">
+  <link rel="stylesheet" href="/shared/css/service.css">
+  <link rel="stylesheet" href="/services/web-and-app-development/style.css">
+  <script src="/shared/js/media.js" defer></script>
+  <script src="/services/web-and-app-development/script.js" defer></script>
+</head>
+<body>
+  {{> header}}
+  <main>
+    <section class="section section--hero split">
+      <div>
+        <h1>Websites and apps built around what people need to do</h1>
+        <p>We design for your customers and staff, from discovery through launch.</p>
+        <button class="btn btn--cta btn--big" data-form-toggle aria-expanded="false" aria-controls="service-form">Book a Free Consultation</button>
+        <div id="service-form" hidden>{{> consultation-form}}</div>
+      </div>
+      <div class="media media--4x3"><img src="/img/service-web.webp" alt="A designer and developer reviewing app screens"></div>
+    </section>
+
+    <section class="section">
+      <h2>What we build</h2>
+      <p>Features can include lead capture, CRM integration, bookings, online payments, customer support and analytics.</p>
+      <div class="grid">
+        <article class="card"><div class="media"><img src="/img/web-corporate.webp" alt="" loading="lazy"></div><h3>Corporate websites</h3><p>Showcase your services and projects, and collect enquiries and quote requests.</p></article>
+        <article class="card"><div class="media"><img src="/img/web-store.webp" alt="" loading="lazy"></div><h3>Online stores</h3><p>Customers browse, buy and pay while you manage products, orders and delivery.</p></article>
+        <article class="card"><div class="media"><img src="/img/web-landing.webp" alt="" loading="lazy"></div><h3>Campaign landing pages</h3><p>Promote an offer or event and collect registrations, enquiries or sales.</p></article>
+        <article class="card"><div class="media"><img src="/img/web-booking.webp" alt="" loading="lazy"></div><h3>Booking and directory sites</h3><p>Help people find a property, provider or service and book it.</p></article>
+        <article class="card"><div class="media"><img src="/img/web-portal.webp" alt="" loading="lazy"></div><h3>Customer and member portals</h3><p>Secure access to documents, requests, progress updates and support.</p></article>
+        <article class="card"><div class="media"><img src="/img/web-mobile.webp" alt="" loading="lazy"></div><h3>Web and mobile apps</h3><p>Manage fieldwork, connect buyers and sellers, or offer self-service.</p></article>
+      </div>
+      <p>Industries include professional services, real estate, retail, fashion, healthcare, education, hospitality, logistics and technology.</p>
+    </section>
+
+    <section class="section section--alt">
+      <h2>How it works</h2>
+      <ol class="flow">
+        <li><strong>Discovery</strong>We review your goals, brand and audience.</li>
+        <li><strong>Content</strong>We gather the content the site or app needs.</li>
+        <li><strong>Design and build</strong>We create it around the tasks your users must complete.</li>
+        <li><strong>Launch and review</strong>You have one week to flag issues or request refinements within the agreed scope.</li>
+      </ol>
+    </section>
+
+    <section class="section split">
+      <div>
+        <h2>Maintenance by subscription</h2>
+        <p>Depending on the plan, we can:</p>
+        <ul>
+          <li>Install updates</li>
+          <li>Check backups and key features</li>
+          <li>Fix issues</li>
+          <li>Make routine content or settings changes</li>
+        </ul>
+      </div>
+      <div class="media media--4x3"><img src="/img/web-maintenance.webp" alt="A developer checking a website on two screens" loading="lazy"></div>
+    </section>
+
+    <section class="section section--alt">
+      <h2>Related services</h2>
+      <div class="grid">
+        <a class="card tile" href="/services/digital-promotion-campaign/">
+          <div class="media"><img src="/img/service-promotion.webp" alt="" loading="lazy"></div>
+          <h3>Digital Promotion Campaign</h3>
+          <p>Bring the right people to your new site.</p>
+        </a>
+        <a class="card tile" href="/services/business-technology-solution/">
+          <div class="media"><img src="/img/service-bts.webp" alt="" loading="lazy"></div>
+          <h3>Business Technology Solution</h3>
+          <p>Connect your site to the way your team works.</p>
+        </a>
+        <a class="card tile" href="/services/corporate-training/">
+          <div class="media"><img src="/img/service-corporate.webp" alt="" loading="lazy"></div>
+          <h3>Corporate Training</h3>
+          <p>Train staff to use the technology their roles require.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section section--hero">
+      <h2>What should your website or app do?</h2>
+      <p>Tell us your goal. You can also <a class="hero-link" href="/brochure/">download our brochure</a>.</p>
+      <button class="btn btn--cta btn--big" data-form-toggle aria-expanded="false" aria-controls="closing-form">Book a Free Consultation</button>
+      <div id="closing-form" hidden>{{> consultation-form}}</div>
+    </section>
+  </main>
+  {{> footer}}
+</body>
+</html>
