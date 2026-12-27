@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {{> head}}
+  <title>Business Technology Solution | Snazzy Digital Techspace</title>
+  <meta name="description" content="Cloud-based systems for day-to-day operations, built around your process, with staff training.">
+  <link rel="stylesheet" href="/shared/css/service.css">
+  <link rel="stylesheet" href="/services/business-technology-solution/style.css">
+  <script src="/shared/js/media.js" defer></script>
+  <script src="/services/business-technology-solution/script.js" defer></script>
+</head>
+<body>
+  {{> header}}
+  <main>
+    <section class="section section--hero split">
+      <div>
+        <h1>Transform your operations with our business technology solutions</h1>
+        <p>We build cloud-based systems for your daily work and train your staff to use them.</p>
+        <button class="btn btn--cta btn--big" data-form-toggle aria-expanded="false" aria-controls="service-form">Book a Free Consultation</button>
+        <div id="service-form" hidden>{{> consultation-form}}</div>
+      </div>
+      <div class="media media--4x3"><img src="/img/service-bts.webp" alt="A manager approving a request on a tablet"></div>
+    </section>
+
+    <section class="section split">
+      <div>
+        <h2>What it is</h2>
+        <p>We review how your team works, agree on what to improve and build a system around it. You can start with one process, such as sales follow-up or purchase approvals.</p>
+        <p>When work spans departments, we connect the steps and records so each team knows what to do.</p>
+      </div>
+      <div class="media media--4x3"><img src="/img/bts-mapping.webp" alt="A team mapping a process on a wall" loading="lazy"></div>
+    </section>
+
+    <section class="section section--alt">
+      <h2>Departments we support</h2>
+      <ul class="departments">
+        <li>Sales</li><li>Marketing</li><li>Finance</li><li>Human resources</li>
+        <li>Customer support</li><li>Inventory and procurement</li><li>IT</li><li>Security</li>
+        <li>Project management</li><li>Operations management</li><li>Legal</li><li>Management</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>How it works</h2>
+      <ol class="flow">
+        <li><strong>Map the current process</strong>We review who handles each step, who approves it and where delays occur.</li>
+        <li><strong>Agree on the new process</strong>Your team flags difficult handovers and agrees what to change.</li>
+        <li><strong>System demonstration</strong>Before you approve the build, your team sees a real task move through the proposed system.</li>
+        <li><strong>Implementation</strong>We configure and deploy the system around the process you approve.</li>
+        <li><strong>User training</strong>Staff and managers practise their own tasks in the live system.</li>
+        <li><strong>Ongoing support</strong>You can subscribe to troubleshooting, guidance and agreed adjustments.</li>
+      </ol>
+    </section>
+
+    <section class="section section--alt split">
+      <div>
+        <h2>What you get</h2>
+        <ul>
+          <li>Digital forms and records</li>
+          <li>Workflow rules and automated approvals</li>
+          <li>Custom functions and integrations</li>
+          <li>User permissions</li>
+          <li>Dashboards and reports</li>
+        </ul>
+      </div>
+      <div class="media media--4x3"><img src="/img/bts-dashboard.webp" alt="A manager checking progress on a dashboard" loading="lazy"></div>
+    </section>
+
+    <section class="section">
+      <h2>Related case study</h2>
+      <article class="card case">
+        <div class="media media--4x3"><img src="/img/case-1.webp" alt="" loading="lazy"></div>
+        <p>Logistics <span class="sample">Sample</span></p>
+        <h3>Purchase approvals in 1 day, down from 5</h3>
+        <p>Requests moved from chat messages into one tracked workflow.</p>
+      </article>
+    </section>
+
+    <section class="section section--alt">
+      <h2>Related services</h2>
+      <div class="grid">
+        <a class="card tile" href="/services/bts-consultation/"><h3>BTS Consultation</h3><p>Find the bottleneck and decide what to fix first.</p></a>
+        <a class="card tile" href="/services/bts-training/"><h3>BTS Training</h3><p>Learn to design and build a working system.</p></a>
+        <a class="card tile" href="/services/web-and-app-development/"><h3>Web and App Development</h3><p>Websites and apps for customers and staff.</p></a>
+      </div>
+    </section>
+
+    <section class="section section--hero">
+      <h2>Which process should we fix first?</h2>
+      <p>Tell us where work gets stuck. You can also <a class="hero-link" href="/brochure/">download our brochure</a>.</p>
+      <button class="btn btn--cta btn--big" data-form-toggle aria-expanded="false" aria-controls="closing-form">Book a Free Consultation</button>
+      <div id="closing-form" hidden>{{> consultation-form}}</div>
+    </section>
+  </main>
+  {{> footer}}
+</body>
+</html>
