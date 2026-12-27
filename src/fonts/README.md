@@ -1,0 +1,1 @@
+Self-hosted Poppins and Inter fonts.
