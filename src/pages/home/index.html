@@ -7,21 +7,18 @@
   <script src="/script.js" defer></script>
 </head>
 <body>
+  {{> header}}
   <main>
     <section class="section section--hero">
-      <h1>Snazzy Digital Techspace</h1>
-      <p>Growing people and business through technology.</p>
-      <button class="btn btn--cta">Book a Free Consultation</button>
+      <h1>Transform your operations with our business technology solutions</h1>
+      <button class="btn btn--cta" data-form-toggle aria-expanded="false" aria-controls="hero-form">Book a Free Consultation</button>
+      <div id="hero-form" hidden>{{> consultation-form}}</div>
     </section>
     <section class="section">
-      <h2>Our new website is on the way</h2>
-      <button class="btn btn--outline" data-theme-toggle>Switch light or dark</button>
-      <div class="grid preview-grid">
-        <div class="card"><h3>Sample card</h3><p>Testing colours and fonts.</p></div>
-        <div class="card"><h3>Sample card</h3><p>Testing the layout.</p></div>
-      </div>
+      <h2>The full Home page comes next</h2>
       <p>&copy; <span id="year"></span></p>
     </section>
   </main>
+  {{> footer}}
 </body>
 </html>
