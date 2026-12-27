@@ -11,6 +11,18 @@ if (process.env.LAUNCH === 'true' && cases.some((c) => c.sample)) {
   throw new Error('Replace the sample case studies before launch');
 }
 
+const team = JSON.parse(read('data/team.json'));
+if (process.env.LAUNCH === 'true' && team.some((m) => m.sample)) {
+  throw new Error('Replace the sample team members before launch');
+}
+const initials = (name) => name.split(' ').map((part) => part[0]).join('').slice(0, 2);
+const teamCards = team.length
+  ? team.map((m) => `<article class="card member">
+<div class="media avatar"><span>${initials(m.name)}</span><img src="/img/${m.image}.webp" alt="${m.name}" loading="lazy"></div>
+<h3>${m.name}</h3><p><strong>${m.role}</strong></p><p>${m.bio}</p>
+${m.sample ? '<span class="sample">Sample</span>' : ''}</article>`).join('')
+  : '<div class="card"><h3>Meet the team, coming soon</h3></div>';
+
 const badge = (c) => (c.sample ? '<span class="sample">Sample</span>' : '');
 const card = (c) => `<a class="card tile" href="/case-studies/${c.slug}/" data-tags="${c.industry}|${c.service}">
 <div class="media media--4x3"><img src="/img/${c.image}.webp" alt="" loading="lazy"></div>
@@ -34,7 +46,7 @@ function buildPages(dir, route = '') {
       const isHome = route === '' && entry.name === 'home';
       buildPages(from, isHome ? '' : path.join(route, entry.name));
     } else if (entry.name.endsWith('.html')) {
-      const html = fill(read(from), { caseCards: cases.map(card).join('') });
+            const html = fill(read(from), { caseCards: cases.map(card).join(''), teamCards });
       write(path.join(OUT, route, entry.name), withPartials(html));
     } else {
       write(path.join(OUT, route, entry.name), fs.readFileSync(from));
