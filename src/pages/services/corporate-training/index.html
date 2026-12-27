@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {{> head}}
+  <title>Corporate Training | Snazzy Digital Techspace</title>
+  <meta name="description" content="On-site or online training that helps staff use the technology their roles require.">
+  <link rel="stylesheet" href="/shared/css/service.css">
+  <link rel="stylesheet" href="/services/corporate-training/style.css">
+  <script src="/shared/js/media.js" defer></script>
+  <script src="/services/corporate-training/script.js" defer></script>
+</head>
+<body>
+  {{> header}}
+  <main>
+    <section class="section section--hero split">
+      <div>
+        <h1>Help your team use the tools their work requires</h1>
+        <p>We train staff on the tasks they actually need to handle.</p>
+        <button class="btn btn--cta btn--big" data-form-toggle aria-expanded="false" aria-controls="service-form">Book a Free Consultation</button>
+        <div id="service-form" hidden>{{> consultation-form}}</div>
+      </div>
+      <div class="media media--4x3"><img src="/img/service-corporate.webp" alt="A trainer leading office staff"></div>
+    </section>
+
+    <section class="section split">
+      <div>
+        <h2>What it is</h2>
+        <p>Role-based technology training for your organisation. Before planning the sessions, we ask managers which tasks staff need to handle and check what they can already do.</p>
+        <h3>Who it's for</h3>
+        <p>Organisations whose teams need to use technology with more confidence.</p>
+      </div>
+      <div class="media media--4x3"><img src="/img/corporate-needs.webp" alt="A trainer discussing needs with a manager" loading="lazy"></div>
+    </section>
+
+    <section class="section section--alt">
+      <h2>How it works</h2>
+      <ol class="flow">
+        <li><strong>Understand the roles</strong>Managers tell us which tasks staff need to handle.</li>
+        <li><strong>Check current skills</strong>We find out what your staff can already do.</li>
+        <li><strong>Train and practise</strong>Choose on-site or online sessions at a time that suits you. Staff practise with demo accounts.</li>
+        <li><strong>Follow up</strong>We check how staff apply what they learnt.</li>
+      </ol>
+    </section>
+
+    <section class="section split">
+      <div>
+        <h2>What you get</h2>
+        <ul>
+          <li>Learning materials for staff</li>
+          <li>Hands-on practice with demo accounts</li>
+          <li>Recordings and transcripts for online participants</li>
+          <li>Agreed measures of progress and a follow-up period</li>
+        </ul>
+      </div>
+      <div class="media media--4x3"><img src="/img/corporate-online.webp" alt="A staff member attending an online session" loading="lazy"></div>
+    </section>
+
+    <section class="section section--alt">
+      <h2>Related services</h2>
+      <div class="grid">
+        <a class="card tile" href="/services/business-technology-solution/">
+          <div class="media"><img src="/img/service-bts.webp" alt="" loading="lazy"></div>
+          <h3>Business Technology Solution</h3>
+          <p>A system built around your process, with user training.</p>
+        </a>
+        <a class="card tile" href="/services/bts-training/">
+          <div class="media"><img src="/img/service-training.webp" alt="" loading="lazy"></div>
+          <h3>BTS Training</h3>
+          <p>Learn to design and build a working system.</p>
+        </a>
+        <a class="card tile" href="/services/bts-consultation/">
+          <div class="media"><img src="/img/service-consultation.webp" alt="" loading="lazy"></div>
+          <h3>BTS Consultation</h3>
+          <p>Find the bottleneck and decide what to fix first.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section section--hero">
+      <h2>What does your team need to do better?</h2>
+      <p>Tell us their roles and tasks. You can also <a class="hero-link" href="/brochure/">download our brochure</a>.</p>
+      <button class="btn btn--cta btn--big" data-form-toggle aria-expanded="false" aria-controls="closing-form">Book a Free Consultation</button>
+      <div id="closing-form" hidden>{{> consultation-form}}</div>
+    </section>
+  </main>
+  {{> footer}}
+</body>
+</html>
