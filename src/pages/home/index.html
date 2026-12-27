@@ -1,18 +1,27 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{> head}}
   <title>Snazzy Digital Techspace</title>
   <link rel="stylesheet" href="/style.css">
   <script src="/script.js" defer></script>
 </head>
 <body>
   <main>
-    <h1>Snazzy Digital Techspace</h1>
-    <p>Growing people and business through technology.</p>
-    <p>Our new website is on the way.</p>
-    <p>&copy; <span id="year"></span></p>
+    <section class="section section--hero">
+      <h1>Snazzy Digital Techspace</h1>
+      <p>Growing people and business through technology.</p>
+      <button class="btn btn--cta">Book a Free Consultation</button>
+    </section>
+    <section class="section">
+      <h2>Our new website is on the way</h2>
+      <button class="btn btn--outline" data-theme-toggle>Switch light or dark</button>
+      <div class="grid preview-grid">
+        <div class="card"><h3>Sample card</h3><p>Testing colours and fonts.</p></div>
+        <div class="card"><h3>Sample card</h3><p>Testing the layout.</p></div>
+      </div>
+      <p>&copy; <span id="year"></span></p>
+    </section>
   </main>
 </body>
 </html>
