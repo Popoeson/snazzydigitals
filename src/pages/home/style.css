@@ -1,3 +1,30 @@
-.preview-grid {
-  margin-top: 24px;
+.hero, .split { display: grid; gap: 32px; }
+@media (min-width: 900px) {
+  .hero { grid-template-columns: 1.2fr 1fr; align-items: start; }
+  .split { grid-template-columns: 1fr 1fr; align-items: center; }
 }
+.hero a { color: #6aa8ff; }
+.hero .consult-form a { color: var(--primary); }
+.btn--big { min-height: 60px; font-size: 1.125rem; }
+
+.media { aspect-ratio: 16 / 9; overflow: hidden; border-radius: 16px; background: linear-gradient(135deg, #0057c8 55%, #f4f7fb22 55%), #13294f; }
+.media--4x3 { aspect-ratio: 4 / 3; }
+.media img { width: 100%; height: 100%; object-fit: cover; }
+
+.partner-strip { display: flex; justify-content: center; padding: 20px; background: var(--surface); }
+
+.track { display: grid; gap: 4px; padding: 0; list-style: none; }
+.track li { padding: 24px 32px; font: 600 1.125rem Poppins, sans-serif; color: #fff; background: #0b1b3a; clip-path: polygon(0 0, 100% 0, calc(100% - 20px) 100%, 0 100%); }
+.track li:nth-child(even) { background: #0057c8; }
+@media (min-width: 700px) { .track { grid-template-columns: repeat(4, 1fr); } }
+
+.steps li { padding: 8px 0; }
+.steps .key { padding-left: 12px; font-weight: 600; border-left: 4px solid var(--primary); }
+.steps small { display: block; font-weight: 400; }
+
+.tile { display: block; color: var(--text); text-decoration: none; transition: border-color 150ms; }
+.tile:hover { border-color: var(--primary); }
+.card .media { margin-bottom: 16px; }
+blockquote.card { margin: 0; }
+.sample { padding: 2px 8px; font-size: 0.75rem; border: 1px dashed currentColor; border-radius: 4px; }
+#brochure .consult-form { max-width: none; margin: 0; align-content: start; }
