@@ -1,0 +1,21 @@
+<form class="card consult-form" data-form="consultation">
+  <label>Name * <input name="name" autocomplete="name" required></label>
+  <label>Email * <input name="email" type="email" autocomplete="email" required></label>
+  <label>Phone <input name="phone" type="tel" autocomplete="tel"></label>
+  <label>Company name * <input name="company" autocomplete="organization" required></label>
+  <label>Service of interest
+    <select name="service">
+      <option value="not-sure">Not sure yet, I'd like advice</option>
+      <option value="bts">Business Technology Solution (BTS)</option>
+      <option value="bts-consultation">BTS Consultation</option>
+      <option value="bts-training">BTS Training</option>
+      <option value="web-app">Web and App Development</option>
+      <option value="digital-promotion">Digital Promotion Campaign</option>
+      <option value="corporate-training">Corporate Training</option>
+    </select>
+  </label>
+  <label>Message <textarea name="message" rows="4" maxlength="2000"></textarea></label>
+  <button class="btn btn--cta">Send request</button>
+  <p class="form-status" role="status"></p>
+  <p><small>We use your details to respond to your request. <a href="/privacy/">Privacy Policy</a></small></p>
+</form>
