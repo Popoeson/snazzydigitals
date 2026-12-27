@@ -1,0 +1,6 @@
+[
+  { "sample": true, "name": "Adaeze Okafor", "role": "Founder and Lead Consultant", "bio": "Maps how teams work and where they get stuck.", "image": "team-1" },
+  { "sample": true, "name": "Tunde Bakare", "role": "Zoho Solutions Developer", "bio": "Builds workflows, forms and dashboards.", "image": "team-2" },
+  { "sample": true, "name": "Chiamaka Eze", "role": "Training Lead", "bio": "Helps staff use new systems with confidence.", "image": "team-3" },
+  { "sample": true, "name": "Ibrahim Musa", "role": "Digital Campaigns Lead", "bio": "Plans and reports on promotion campaigns.", "image": "team-4" }
+]
