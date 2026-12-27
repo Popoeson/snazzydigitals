@@ -2,21 +2,131 @@
 <html lang="en">
 <head>
   {{> head}}
-  <title>Snazzy Digital Techspace</title>
+  <title>Snazzy Digital Techspace | Transform your operations</title>
+  <meta name="description" content="Zoho partner in Nigeria. We turn slow approvals and manual follow-ups into systems your team can see and use.">
   <link rel="stylesheet" href="/style.css">
   <script src="/script.js" defer></script>
 </head>
 <body>
   {{> header}}
   <main>
-    <section class="section section--hero">
-      <h1>Transform your operations with our business technology solutions</h1>
-      <button class="btn btn--cta" data-form-toggle aria-expanded="false" aria-controls="hero-form">Book a Free Consultation</button>
-      <div id="hero-form" hidden>{{> consultation-form}}</div>
+    <section class="section section--hero hero">
+      <div>
+        <h1>Transform your operations with our business technology solutions</h1>
+        <p>Replace slow approvals and manual follow-ups with a system your whole team can see and use.</p>
+        <button class="btn btn--cta btn--big" data-form-toggle aria-expanded="false" aria-controls="hero-form">Book a Free Consultation</button>
+        <p><a href="#brochure">Download Brochure</a></p>
+        <div id="hero-form" hidden>{{> consultation-form}}</div>
+      </div>
+      <div class="media media--4x3"><img src="/img/hero.webp" alt="A team reviewing a workflow together"></div>
     </section>
+
+    <div class="partner-strip"><img class="partner-badge" src="/img/zoho-partner.png" alt="Zoho Partners" width="180"></div>
+
     <section class="section">
-      <h2>The full Home page comes next</h2>
-      <p>&copy; <span id="year"></span></p>
+      <h2>Start with one process</h2>
+      <p>Take a purchase request. Everyone can track it from start to finish.</p>
+      <ol class="track">
+        <li>Request</li><li>Approval</li><li>Purchasing</li><li>Finance</li>
+      </ol>
+      <p>Your team sees which requests are pending, who acts next and which steps are complete.</p>
+    </section>
+
+    <section class="section section--alt split">
+      <div>
+        <h2>See it before you approve the build</h2>
+        <ol class="steps">
+          <li>Map the current process</li>
+          <li>Agree on the new process</li>
+          <li class="key">System demonstration<small>Your team watches a real task move through the proposed system.</small></li>
+          <li>System implementation</li>
+          <li>User training</li>
+          <li>Post-implementation support</li>
+        </ol>
+      </div>
+      <div class="media media--4x3"><img src="/img/demo.webp" alt="A system demonstration to a team" loading="lazy"></div>
+    </section>
+
+    <section class="section">
+      <h2>How we can help</h2>
+      <div class="grid">
+        <a class="card tile" href="/services/business-technology-solution/"><div class="media"><img src="/img/service-bts.webp" alt="" loading="lazy"></div><h3>Business Technology Solution</h3><p>Cloud systems for daily operations, with your staff trained to use them.</p></a>
+        <a class="card tile" href="/services/bts-consultation/"><div class="media"><img src="/img/service-consultation.webp" alt="" loading="lazy"></div><h3>BTS Consultation</h3><p>We trace the bottleneck and help you decide what to fix first.</p></a>
+        <a class="card tile" href="/services/bts-training/"><div class="media"><img src="/img/service-training.webp" alt="" loading="lazy"></div><h3>BTS Training</h3><p>Learn to design and build a working business system.</p></a>
+        <a class="card tile" href="/services/web-and-app-development/"><div class="media"><img src="/img/service-web.webp" alt="" loading="lazy"></div><h3>Web and App Development</h3><p>Websites and apps built around what your customers and staff need to do.</p></a>
+        <a class="card tile" href="/services/digital-promotion-campaign/"><div class="media"><img src="/img/service-promotion.webp" alt="" loading="lazy"></div><h3>Digital Promotion Campaign</h3><p>Campaigns that bring qualified enquiries, sales and registrations.</p></a>
+        <a class="card tile" href="/services/corporate-training/"><div class="media"><img src="/img/service-corporate.webp" alt="" loading="lazy"></div><h3>Corporate Training</h3><p>Your staff learn the technology their roles require.</p></a>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <h2>Case studies</h2>
+      <div class="grid">
+        <article class="card"><div class="media media--4x3"><img src="/img/case-1.webp" alt="" loading="lazy"></div><p>Logistics <span class="sample">Sample</span></p><h3>Purchase approvals in 1 day, down from 5</h3><p>Requests moved from chat messages into one tracked workflow.</p></article>
+        <article class="card"><div class="media media--4x3"><img src="/img/case-2.webp" alt="" loading="lazy"></div><p>Retail <span class="sample">Sample</span></p><h3>Every sales lead followed up</h3><p>A shared pipeline replaced notebooks and memory.</p></article>
+        <article class="card"><div class="media media--4x3"><img src="/img/case-3.webp" alt="" loading="lazy"></div><p>Education <span class="sample">Sample</span></p><h3>Enrolment records in one place</h3><p>Forms, payments and follow-up connected for the admin team.</p></article>
+      </div>
+      <p><a href="/case-studies/">View all case studies</a></p>
+    </section>
+
+    <section class="section split">
+      <div>
+        <h2>Your Zoho partner</h2>
+        <p>We configure and deploy Zoho around the process you approve: digital forms, automated approvals, permissions, dashboards and reports.</p>
+        <img class="partner-badge" src="/img/zoho-partner.png" alt="Zoho Partners" width="200" loading="lazy">
+      </div>
+      <div class="media media--4x3"><img src="/img/partnership.webp" alt="A consultant setting up a business system" loading="lazy"></div>
+    </section>
+
+    <section class="section section--alt">
+      <h2>What clients say</h2>
+      <div class="grid">
+        <blockquote class="card"><span class="sample">Sample</span><p>We can now see who needs to act on every request.</p><cite>Sample name, Operations Manager</cite></blockquote>
+        <blockquote class="card"><span class="sample">Sample</span><p>Seeing the system before approving it removed our doubts.</p><cite>Sample name, Managing Director</cite></blockquote>
+        <blockquote class="card"><span class="sample">Sample</span><p>Our staff were using it confidently after training.</p><cite>Sample name, Admin Lead</cite></blockquote>
+      </div>
+    </section>
+
+    <section class="section split">
+      <div class="media"><img src="/img/community.webp" alt="Young tech professionals learning together" loading="lazy"></div>
+      <div>
+        <h2>Join the Snazzy Community</h2>
+        <p>Training, mentorship and real projects for young professionals.</p>
+        <p><strong>Community link coming soon</strong></p>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <h2>Resources</h2>
+      <div class="grid">
+        <div class="card"><div class="media"><img src="/img/res-blog.webp" alt="" loading="lazy"></div><h3>Blog</h3><p>Coming soon</p></div>
+        <a class="card tile" href="/brochure/"><div class="media"><img src="/img/res-brochure.webp" alt="" loading="lazy"></div><h3>Services brochure</h3><p>Everything we offer in one document.</p></a>
+        <a class="card tile" href="/faq/"><div class="media"><img src="/img/res-faq.webp" alt="" loading="lazy"></div><h3>FAQ</h3><p>Common questions, answered.</p></a>
+      </div>
+    </section>
+
+    <section class="section grid" id="brochure">
+      <form class="card consult-form" data-form="brochure">
+        <h2>Get our brochure</h2>
+        <label>Name * <input name="name" autocomplete="name" required></label>
+        <label>Email * <input name="email" type="email" autocomplete="email" required></label>
+        <button class="btn btn--outline">Get brochure</button>
+        <p class="form-status" role="status"></p>
+      </form>
+      <form class="card consult-form" data-form="newsletter">
+        <h2>Newsletter</h2>
+        <label>First name * <input name="firstName" autocomplete="given-name" required></label>
+        <label>Last name * <input name="lastName" autocomplete="family-name" required></label>
+        <label>Email * <input name="email" type="email" autocomplete="email" required></label>
+        <button class="btn btn--outline">Subscribe</button>
+        <p class="form-status" role="status"></p>
+      </form>
+    </section>
+
+    <section class="section section--hero">
+      <h2>Which process should we fix first?</h2>
+      <button class="btn btn--cta btn--big" data-form-toggle aria-expanded="false" aria-controls="closing-form">Book a Free Consultation</button>
+      <div id="closing-form" hidden>{{> consultation-form}}</div>
     </section>
   </main>
   {{> footer}}
