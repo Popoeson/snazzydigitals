@@ -72,7 +72,8 @@ cases.forEach((c, i) => {
 for (const file of ['style.css', 'script.js']) {
   write(path.join(OUT, 'case-study-assets', file), fs.readFileSync(path.join(template, file)));
 }
-for (const folder of ['shared/css', 'shared/js', 'fonts', 'img']) {
+fs.copyFileSync(path.join(OUT, '404/index.html'), path.join(OUT, '404.html'));
+for (const folder of ['shared/css', 'shared/js', 'fonts', 'img', 'docs']) {
   const from = path.join(SRC, folder);
   if (fs.existsSync(from)) fs.cpSync(from, path.join(OUT, folder), { recursive: true });
 }
