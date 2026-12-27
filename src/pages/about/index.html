@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {{> head}}
+  <title>About | Snazzy Digital Techspace</title>
+  <meta name="description" content="A Zoho partner in Nigeria, growing people and business through technology.">
+  <link rel="stylesheet" href="/shared/css/service.css">
+  <link rel="stylesheet" href="/about/style.css">
+  <script src="/shared/js/media.js" defer></script>
+  <script src="/about/script.js" defer></script>
+</head>
+<body>
+  {{> header}}
+  <main>
+    <section class="section section--hero split">
+      <div><h1>Growing people and business through technology</h1></div>
+      <div class="media media--4x3"><img src="/img/about-hero.webp" alt="The Snazzy team at work"></div>
+    </section>
+
+    <section class="section split">
+      <div>
+        <h2>Our story</h2>
+        <p>Snazzy Digital Techspace helps businesses improve their daily operations with technology, and runs a community where young tech talent learn and grow.</p>
+        <p>We are a Zoho partner in Nigeria. We show your team how a real task would work before you approve the build.</p>
+        <img class="partner-badge" src="/img/zoho-partner.png" alt="Zoho Partners" width="180" loading="lazy">
+      </div>
+      <div class="media media--4x3"><img src="/img/about-story.webp" alt="A planning session with a client" loading="lazy"></div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="grid">
+        <div class="card"><h2>Vision</h2><p>Businesses that run smoothly and people who are equipped to build the technology behind them.</p></div>
+        <div class="card"><h2>Mission</h2><p>To help organisations work better through practical technology, and to develop young talent through training and real projects.</p></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>What we support</h2>
+      <div class="grid">
+        <div class="card"><div class="media"><img src="/img/support-community.webp" alt="" loading="lazy"></div><h3>Community and continuous upskilling</h3></div>
+        <div class="card"><div class="media"><img src="/img/support-business.webp" alt="" loading="lazy"></div><h3>Business development</h3></div>
+        <div class="card"><div class="media"><img src="/img/support-technology.webp" alt="" loading="lazy"></div><h3>Modern technology</h3></div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <h2>Our values</h2>
+      <div class="grid values">
+        <div class="card"><h3>Community</h3><p>We learn and grow together.</p></div>
+        <div class="card"><h3>Collaboration</h3><p>We design with the people who do the work.</p></div>
+        <div class="card"><h3>Innovation</h3><p>We look for better ways to get things done.</p></div>
+        <div class="card"><h3>Excellence</h3><p>We care about the details and the outcome.</p></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Our team</h2>
+      <div class="grid">{{teamCards}}</div>
+    </section>
+
+    <section class="section section--hero">
+      <h2>Let's talk about your business</h2>
+      <a class="btn btn--cta btn--big" href="/contact/">Book a Free Consultation</a>
+    </section>
+  </main>
+  {{> footer}}
+</body>
+</html>
