@@ -1,0 +1,29 @@
+@font-face { font-family: Poppins; font-weight: 600; font-display: swap; src: url(/fonts/poppins-latin-600-normal.woff2) format('woff2'); }
+@font-face { font-family: Poppins; font-weight: 700; font-display: swap; src: url(/fonts/poppins-latin-700-normal.woff2) format('woff2'); }
+@font-face { font-family: Inter; font-weight: 400; font-display: swap; src: url(/fonts/inter-latin-400-normal.woff2) format('woff2'); }
+@font-face { font-family: Inter; font-weight: 600; font-display: swap; src: url(/fonts/inter-latin-600-normal.woff2) format('woff2'); }
+
+:root {
+  --bg: #ffffff;
+  --surface: #f4f7fb;
+  --text: #0b1b3a;
+  --text-muted: #4a5875;
+  --border: #d9e1ee;
+  --primary: #0057c8;
+  --cta-bg: #f58634;
+  --cta-text: #0b1b3a;
+  --hero-bg: #0b1b3a;
+  --hero-text: #ffffff;
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --bg: #0b1220;
+  --surface: #121c30;
+  --text: #e8eef8;
+  --text-muted: #9fb0cc;
+  --border: #24324d;
+  --primary: #6aa8ff;
+  --hero-bg: #070e1c;
+  color-scheme: dark;
+}
