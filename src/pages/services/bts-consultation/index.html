@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {{> head}}
+  <title>BTS Consultation | Snazzy Digital Techspace</title>
+  <meta name="description" content="We trace the bottleneck in your operations and help you decide what to fix first.">
+  <link rel="stylesheet" href="/shared/css/service.css">
+  <link rel="stylesheet" href="/services/bts-consultation/style.css">
+  <script src="/shared/js/media.js" defer></script>
+  <script src="/services/bts-consultation/script.js" defer></script>
+</head>
+<body>
+  {{> header}}
+  <main>
+    <section class="section section--hero split">
+      <div>
+        <h1>Find out what is slowing your business down</h1>
+        <p>We trace the bottleneck and help you decide what to address first.</p>
+        <button class="btn btn--cta btn--big" data-form-toggle aria-expanded="false" aria-controls="service-form">Book a Free Consultation</button>
+        <div id="service-form" hidden>{{> consultation-form}}</div>
+      </div>
+      <div class="media media--4x3"><img src="/img/service-consultation.webp" alt="A consultant mapping a process with staff"></div>
+    </section>
+
+    <section class="section split">
+      <div>
+        <h2>What it is</h2>
+        <p>A review of how work gets done in your organisation: who is responsible for what, where information is kept, how approvals work and which tasks need manual follow-up.</p>
+        <h3>Who it's for</h3>
+        <p>Businesses where approvals take too long or decisions depend on one person.</p>
+      </div>
+      <div class="media media--4x3"><img src="/img/consult-interview.webp" alt="A consultant interviewing a staff member" loading="lazy"></div>
+    </section>
+
+    <section class="section section--alt">
+      <h2>How it works</h2>
+      <ol class="flow">
+        <li><strong>Agree the scope</strong>We agree with you on what to review.</li>
+        <li><strong>Meet your people</strong>We talk with managers and the staff who do the work.</li>
+        <li><strong>Trace the work</strong>We follow responsibilities, records, approvals and dependencies.</li>
+        <li><strong>Report and decide</strong>We discuss the findings and what decisions come next.</li>
+      </ol>
+    </section>
+
+    <section class="section split">
+      <div>
+        <h2>What you get</h2>
+        <ul>
+          <li>A written report for management</li>
+          <li>Findings on your structure, processes and systems</li>
+          <li>Recommendations in order of priority</li>
+          <li>A discussion of which changes to make</li>
+        </ul>
+      </div>
+      <div class="media media--4x3"><img src="/img/consult-report.webp" alt="Managers discussing a report" loading="lazy"></div>
+    </section>
+
+    <section class="section section--alt">
+      <h2>Related services</h2>
+      <div class="grid">
+        <a class="card tile" href="/services/business-technology-solution/">
+          <div class="media"><img src="/img/service-bts.webp" alt="" loading="lazy"></div>
+          <h3>Business Technology Solution</h3>
+          <p>Turn the findings into a working system.</p>
+        </a>
+        <a class="card tile" href="/services/bts-training/">
+          <div class="media"><img src="/img/service-training.webp" alt="" loading="lazy"></div>
+          <h3>BTS Training</h3>
+          <p>Learn to design and build a working system.</p>
+        </a>
+        <a class="card tile" href="/services/corporate-training/">
+          <div class="media"><img src="/img/service-corporate.webp" alt="" loading="lazy"></div>
+          <h3>Corporate Training</h3>
+          <p>Train staff on the technology their roles require.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section section--hero">
+      <h2>Where does work get stuck?</h2>
+      <p>Tell us, and we'll help you start there. You can also <a class="hero-link" href="/brochure/">download our brochure</a>.</p>
+      <button class="btn btn--cta btn--big" data-form-toggle aria-expanded="false" aria-controls="closing-form">Book a Free Consultation</button>
+      <div id="closing-form" hidden>{{> consultation-form}}</div>
+    </section>
+  </main>
+  {{> footer}}
+</body>
+</html>
