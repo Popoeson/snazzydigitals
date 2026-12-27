@@ -3,27 +3,41 @@ import path from 'node:path';
 
 const SRC = 'src';
 const OUT = 'dist';
+const read = (file) => fs.readFileSync(file, 'utf8');
+const cases = JSON.parse(read('data/case-studies.json'));
 
-// Replaces {{> name}} with src/shared/partials/name.html
+// Set LAUNCH=true in Vercel at launch so samples cannot go live
+if (process.env.LAUNCH === 'true' && cases.some((c) => c.sample)) {
+  throw new Error('Replace the sample case studies before launch');
+}
+
+const badge = (c) => (c.sample ? '<span class="sample">Sample</span>' : '');
+const card = (c) => `<a class="card tile" href="/case-studies/${c.slug}/" data-tags="${c.industry}|${c.service}">
+<div class="media media--4x3"><img src="/img/${c.image}.webp" alt="" loading="lazy"></div>
+<p>${c.industry} ${badge(c)}</p><h3>${c.title}</h3><p>${c.summary}</p></a>`;
+
+const fill = (html, values) =>
+  html.replace(/\{\{\s*(\w+)\s*\}\}/g, (match, key) => (key in values ? values[key] : match));
 const withPartials = (html) =>
   html.replace(/\{\{>\s*([\w-]+)\s*\}\}/g, (_, name) =>
-    withPartials(fs.readFileSync(path.join(SRC, 'shared/partials', `${name}.html`), 'utf8')));
+    withPartials(read(path.join(SRC, 'shared/partials', `${name}.html`))));
 
-// Each folder in src/pages becomes a URL; "home" becomes "/"
+function write(file, content) {
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, content);
+}
+
 function buildPages(dir, route = '') {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
     const from = path.join(dir, entry.name);
     if (entry.isDirectory()) {
       const isHome = route === '' && entry.name === 'home';
       buildPages(from, isHome ? '' : path.join(route, entry.name));
-      continue;
-    }
-    const to = path.join(OUT, route, entry.name);
-    fs.mkdirSync(path.dirname(to), { recursive: true });
-    if (entry.name.endsWith('.html')) {
-      fs.writeFileSync(to, withPartials(fs.readFileSync(from, 'utf8')));
+    } else if (entry.name.endsWith('.html')) {
+      const html = fill(read(from), { caseCards: cases.map(card).join('') });
+      write(path.join(OUT, route, entry.name), withPartials(html));
     } else {
-      fs.copyFileSync(from, to);
+      write(path.join(OUT, route, entry.name), fs.readFileSync(from));
     }
   }
 }
@@ -31,9 +45,22 @@ function buildPages(dir, route = '') {
 fs.rmSync(OUT, { recursive: true, force: true });
 buildPages(path.join(SRC, 'pages'));
 
+const template = path.join(SRC, 'templates/case-study');
+cases.forEach((c, i) => {
+  const html = fill(read(path.join(template, 'index.html')), {
+    ...c,
+    badge: badge(c),
+    steps: c.steps.map((s, n) => `<li><strong>${s}</strong><div class="media"><img src="/img/${c.image}-step-${n + 1}.webp" alt="" loading="lazy"></div></li>`).join(''),
+    results: c.results.map(([value, label]) => `<div class="card"><span class="metric">${value}</span>${label}</div>`).join(''),
+    next: card(cases[(i + 1) % cases.length]),
+  });
+  write(path.join(OUT, 'case-studies', c.slug, 'index.html'), withPartials(html));
+});
+
+for (const file of ['style.css', 'script.js']) {
+  write(path.join(OUT, 'case-study-assets', file), fs.readFileSync(path.join(template, file)));
+}
 for (const folder of ['shared/css', 'shared/js', 'fonts', 'img']) {
   const from = path.join(SRC, folder);
-  if (fs.existsSync(from)) {
-    fs.cpSync(from, path.join(OUT, folder), { recursive: true });
-  }
+  if (fs.existsSync(from)) fs.cpSync(from, path.join(OUT, folder), { recursive: true });
 }
