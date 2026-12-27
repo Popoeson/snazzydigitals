@@ -1,0 +1,2 @@
+.faq details { max-width: 760px; margin-bottom: 8px; padding: 0 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; }
+.faq summary { padding: 14px 0; font-weight: 600; cursor: pointer; }
