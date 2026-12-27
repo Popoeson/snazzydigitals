@@ -1,0 +1,7 @@
+.snapshot { display: grid; gap: 16px; margin: 0; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+.snapshot dt { color: var(--text-muted); }
+.snapshot dd { margin: 0; font-weight: 600; }
+.flow .media { margin-top: 12px; }
+.metric { display: block; font: 700 2rem Poppins, sans-serif; color: var(--primary); }
+.quote { margin: 0 0 32px; font-size: 1.5rem; }
+.next { max-width: 480px; }
