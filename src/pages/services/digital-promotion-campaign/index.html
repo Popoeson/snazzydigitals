@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {{> head}}
+  <title>Digital Promotion Campaign | Snazzy Digital Techspace</title>
+  <meta name="description" content="Campaigns planned to bring qualified enquiries, product sales and event registrations.">
+  <link rel="stylesheet" href="/shared/css/service.css">
+  <link rel="stylesheet" href="/services/digital-promotion-campaign/style.css">
+  <script src="/shared/js/media.js" defer></script>
+  <script src="/services/digital-promotion-campaign/script.js" defer></script>
+</head>
+<body>
+  {{> header}}
+  <main>
+    <section class="section section--hero split">
+      <div>
+        <h1>Campaigns with a goal you can measure</h1>
+        <p>Bring in qualified enquiries, drive product sales, increase event registrations or introduce a new service.</p>
+        <button class="btn btn--cta btn--big" data-form-toggle aria-expanded="false" aria-controls="service-form">Book a Free Consultation</button>
+        <div id="service-form" hidden>{{> consultation-form}}</div>
+      </div>
+      <div class="media media--4x3"><img src="/img/service-promotion.webp" alt="A marketer checking campaign results"></div>
+    </section>
+
+    <section class="section">
+      <h2>Where we reach your audience</h2>
+      <div class="grid">
+        <article class="card"><div class="media"><img src="/img/promo-social.webp" alt="" loading="lazy"></div><h3>Social media</h3><p>Posts and ads that reach the people most likely to respond to your offer.</p></article>
+        <article class="card"><div class="media"><img src="/img/promo-search.webp" alt="" loading="lazy"></div><h3>Google Ads</h3><p>Reach people searching for relevant products or services.</p></article>
+        <article class="card"><div class="media"><img src="/img/promo-email.webp" alt="" loading="lazy"></div><h3>Email marketing</h3><p>Follow up with prospects or re-engage existing customers.</p></article>
+        <article class="card"><div class="media"><img src="/img/promo-influencer.webp" alt="" loading="lazy"></div><h3>Influencer marketing</h3><p>Work with creators whose audiences are likely to respond.</p></article>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <h2>How it works</h2>
+      <ol class="flow">
+        <li><strong>Agree the goal</strong>We decide what the campaign should achieve and how to measure it.</li>
+        <li><strong>Research</strong>We study how your audience makes decisions.</li>
+        <li><strong>Approve the plan</strong>We present our findings and proposed campaign before launch.</li>
+        <li><strong>Run and report</strong>We report at agreed intervals while the campaign runs.</li>
+      </ol>
+    </section>
+
+    <section class="section split">
+      <div>
+        <h2>What you get</h2>
+        <ul>
+          <li>A researched campaign plan for your approval</li>
+          <li>Regular reports on figures such as enquiries, registrations, sales or cost per lead</li>
+          <li>A final report on what the campaign achieved</li>
+          <li>What to adjust next time</li>
+        </ul>
+      </div>
+      <div class="media media--4x3"><img src="/img/promo-report.webp" alt="A team reviewing campaign charts" loading="lazy"></div>
+    </section>
+
+    <section class="section section--alt">
+      <h2>Related services</h2>
+      <div class="grid">
+        <a class="card tile" href="/services/web-and-app-development/">
+          <div class="media"><img src="/img/service-web.webp" alt="" loading="lazy"></div>
+          <h3>Web and App Development</h3>
+          <p>Give your campaign a landing page that collects enquiries.</p>
+        </a>
+        <a class="card tile" href="/services/business-technology-solution/">
+          <div class="media"><img src="/img/service-bts.webp" alt="" loading="lazy"></div>
+          <h3>Business Technology Solution</h3>
+          <p>Follow up every lead in one system.</p>
+        </a>
+        <a class="card tile" href="/services/corporate-training/">
+          <div class="media"><img src="/img/service-corporate.webp" alt="" loading="lazy"></div>
+          <h3>Corporate Training</h3>
+          <p>Train staff to use the technology their roles require.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section section--hero">
+      <h2>What should your next campaign achieve?</h2>
+      <p>Tell us your goal. You can also <a class="hero-link" href="/brochure/">download our brochure</a>.</p>
+      <button class="btn btn--cta btn--big" data-form-toggle aria-expanded="false" aria-controls="closing-form">Book a Free Consultation</button>
+      <div id="closing-form" hidden>{{> consultation-form}}</div>
+    </section>
+  </main>
+  {{> footer}}
+</body>
+</html>
