@@ -1,0 +1,4 @@
+.departments { display: flex; flex-wrap: wrap; gap: 12px; padding: 0; list-style: none; }
+.departments li { padding: 10px 18px; background: var(--bg); border: 1px solid var(--border); border-radius: 999px; font-weight: 600; }
+.case { max-width: 480px; }
+.hero-link { color: #6aa8ff; }
