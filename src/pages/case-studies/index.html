@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {{> head}}
+  <title>Case Studies | Snazzy Digital Techspace</title>
+  <meta name="description" content="How we help teams replace manual work with systems they can see and use.">
+  <link rel="stylesheet" href="/shared/css/service.css">
+  <link rel="stylesheet" href="/case-studies/style.css">
+  <script src="/shared/js/media.js" defer></script>
+  <script src="/case-studies/script.js" defer></script>
+</head>
+<body>
+  {{> header}}
+  <main>
+    <section class="section section--hero">
+      <h1>How work changes after a better system</h1>
+      <p>The problem, what we noticed, what we did and what changed.</p>
+    </section>
+    <section class="section">
+      <div class="chips" aria-label="Filter case studies"></div>
+      <div class="grid">{{caseCards}}</div>
+    </section>
+    <section class="section section--hero">
+      <h2>Which process should we fix first?</h2>
+      <button class="btn btn--cta btn--big" data-form-toggle aria-expanded="false" aria-controls="closing-form">Book a Free Consultation</button>
+      <div id="closing-form" hidden>{{> consultation-form}}</div>
+    </section>
+  </main>
+  {{> footer}}
+</body>
+</html>
