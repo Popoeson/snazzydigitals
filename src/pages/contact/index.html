@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {{> head}}
+  <title>Contact | Snazzy Digital Techspace</title>
+  <meta name="description" content="Book a free consultation with Snazzy Digital Techspace.">
+  <link rel="stylesheet" href="/shared/css/service.css">
+  <link rel="stylesheet" href="/contact/style.css">
+  <script src="/shared/js/media.js" defer></script>
+  <script src="/contact/script.js" defer></script>
+</head>
+<body>
+  {{> header}}
+  <main>
+    <section class="section section--hero">
+      <h1>Book a free consultation</h1>
+      <p>Tell us where work gets stuck. We reply within 24 hours.</p>
+    </section>
+    <section class="section split contact">
+      <div>{{> consultation-form}}</div>
+      <div>
+        <div class="media media--4x3"><img src="/img/contact-office.webp" alt="A consultant ready to welcome a client" loading="lazy"></div>
+        <h2>Reach us directly</h2>
+        <p><a href="mailto:hello@snazzydigitals.com">hello@snazzydigitals.com</a><br><a href="mailto:support@snazzydigitals.com">support@snazzydigitals.com</a></p>
+        <p>WhatsApp: number coming soon</p>
+        <p>Phone: coming soon</p>
+        <p>Address: coming soon, Lagos, Nigeria</p>
+        <p>Social links: coming soon</p>
+      </div>
+    </section>
+  </main>
+  {{> footer}}
+</body>
+</html>
