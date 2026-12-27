@@ -27,7 +27,7 @@ document.querySelectorAll('[data-form-toggle]').forEach((button) => {
 
 // On pages with a collapsible form, the header button opens it
 const firstToggle = document.querySelector('[data-form-toggle]');
-if (firstToggle) {
+if (firstToggle && location.pathname === '/') {
   document.querySelector('.header-cta')?.addEventListener('click', (event) => {
     event.preventDefault();
     firstToggle.scrollIntoView({ block: 'center' });
