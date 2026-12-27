@@ -36,7 +36,7 @@ if (firstToggle && location.pathname === '/') {
 }
 
 // Add your public Turnstile site key here
-const SITE_KEY = '';
+const SITE_KEY = '0x4AAAAAAHEeDey1VNu1asj7';
 let turnstileLoading;
 
 const loadTurnstile = () => {
