@@ -28,3 +28,9 @@
 blockquote.card { margin: 0; }
 .sample { padding: 2px 8px; font-size: 0.75rem; border: 1px dashed currentColor; border-radius: 4px; }
 #brochure .consult-form { max-width: none; margin: 0; align-content: start; }
+
+.testimonial { display: flex; flex-direction: column; justify-content: space-between; }
+.person { display: flex; align-items: center; gap: 12px; }
+.initials { display: grid; place-items: center; flex: none; width: 48px; height: 48px; border-radius: 50%; background: #0057c8; color: #fff; font-weight: 600; }
+.person cite { font-style: normal; }
+.person cite strong { display: block; }
