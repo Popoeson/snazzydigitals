@@ -126,3 +126,25 @@
 :root[data-theme="dark"] .field-error { color: #ff7b7b; }
 .consult-form [aria-invalid="true"] { border-color: #c62828; }
 .consult-form button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* Text links: no underline, soft highlight that fills on hover */
+a:not([class]) { text-decoration: none; font-weight: 600; background: linear-gradient(rgba(0,87,200,.14), rgba(0,87,200,.14)) 0 100% / 100% 3px no-repeat; border-radius: 4px; transition: background-size 200ms; }
+a:not([class]):hover { background-size: 100% 100%; }
+
+/* Standalone links become glass pills */
+.hero a[href="#brochure"], .section > p > a[href="/case-studies/"] { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 20px; background: var(--glass); border: 1px solid var(--glass-edge); border-radius: 999px; box-shadow: var(--glass-shine); }
+.section > p > a[href="/case-studies/"]::after { content: "→"; }
+.hero a[href="#brochure"] { --glass: rgba(255,255,255,.1); --glass-edge: rgba(255,255,255,.3); --glass-shine: none; color: #fff; }
+
+.icon { width: 20px; height: 20px; flex: none; fill: currentColor; }
+.icon-link { display: flex; align-items: center; gap: 10px; width: fit-content; max-width: 100%; min-height: 44px; font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
+.socials { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+.socials a { display: grid; place-items: center; width: 44px; height: 44px; background: var(--glass); border: 1px solid var(--glass-edge); border-radius: 50%; transition: transform 150ms; }
+.socials a:hover, .icon-link:hover { transform: translateY(-2px); }
+
+/* Footer */
+.site-footer a { width: fit-content; max-width: 100%; text-decoration: none; background: none; font-weight: 400; transition: color 150ms, transform 150ms; }
+.site-footer a:hover { color: #6aa8ff; transform: translateX(3px); }
+.site-footer .icon-link { display: flex; }
+.site-footer .socials a { display: grid; width: 44px; background: rgba(255,255,255,.1); border-color: rgba(255,255,255,.25); }
+.site-footer .whatsapp { color: #4cc38a; }
